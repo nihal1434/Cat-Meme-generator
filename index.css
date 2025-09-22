@@ -122,24 +122,25 @@ input[type="radio"]{
 /* modal */
 
 .meme-modal{
-    display: none; /*flex when displayed*/
+    display: none; 
     position: fixed;
-    margin: auto;
-    top: 80px;
+    top: 0;
     left: 0;
-    right: 0;
+    width: 100%;
+    height: 100%;
     align-items: center;
     justify-content: center;
     border: 1px solid #67595e;
     border-radius: 5px;
-    width: 420px;
-    height: 490px;
-    background-color: #fff0ee;
+    z-index: 1000;
+    background-color: rgba(0,0,0,0.6);
 }
 
 .cat-img{
     max-width: 340px;
     max-height: 420px;
+    min-width: 50%;
+    min-height: 50%;
     border-radius: 5px;
 }
 
